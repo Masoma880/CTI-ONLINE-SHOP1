@@ -102,13 +102,13 @@
   {
     name: "Pearl Heels",
     price: 1500,
-    image: "shoes3.jpeg",
+    image: "Shoes3.jpeg",
     description: "Elegant bridal shoes"
   },
   {
     name: "Pearl Heels",
     price: 1200,
-    image: "shoes4.jpeg",
+    image: "Shoes4.jpeg",
     description: "Elegant bridal shoes"
   },
   {
